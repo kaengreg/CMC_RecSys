@@ -1,0 +1,15 @@
+{
+"meta":{"test_sets":[],"test_metrics":[],"learn_metrics":[],"launch_mode":"Train","parameters":"","iteration_count":500,"learn_sets":["learn"],"name":"experiment"},
+"iterations":[
+{"iteration":0,"passed_time":0.1401358246,"remaining_time":69.92777648},
+{"iteration":50,"passed_time":7.079435923,"remaining_time":62.32679861},
+{"iteration":100,"passed_time":14.05289112,"remaining_time":55.51587682},
+{"iteration":150,"passed_time":21.05920608,"remaining_time":48.67326438},
+{"iteration":200,"passed_time":28.0911351,"remaining_time":41.78731043},
+{"iteration":250,"passed_time":35.14755038,"remaining_time":34.86749022},
+{"iteration":300,"passed_time":42.11187731,"remaining_time":27.84140726},
+{"iteration":350,"passed_time":49.09597513,"remaining_time":20.84131138},
+{"iteration":400,"passed_time":56.10890072,"remaining_time":13.85232212},
+{"iteration":450,"passed_time":63.07324844,"remaining_time":6.852747614},
+{"iteration":499,"passed_time":69.9863886,"remaining_time":0}
+]}
